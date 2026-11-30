@@ -100,7 +100,7 @@ ax.text(gx + gw / 2, gy + gh / 2 - 0.42,
         "НКУ, планирование\nполётных операций,\nприём телеметрии,\nпередача команд,\nфайловый обмен",
         fontsize=9.5, color="#4A4230", ha="center", va="center")
 
-# стрелка «радиолиния»
+# стрелка 'радиолиния'
 arrow = FancyArrowPatch((gx, gy + gh / 2 + 1.3), (7.28, gy + gh / 2 + 1.3),
                         arrowstyle="<|-|>", mutation_scale=16,
                         linewidth=1.6, color="#6B5F3F")
