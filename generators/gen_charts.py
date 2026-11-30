@@ -1,17 +1,31 @@
 # -*- coding: utf-8 -*-
 """Генерация рисунков 1 и 3 для статьи о бортовом ПО кубсатов."""
+import os
+
 import matplotlib
+
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 import matplotlib.font_manager as fm
+import matplotlib.pyplot as plt
 import numpy as np
-import os
 
-fm.fontManager.addfont('/usr/share/fonts/truetype/chinese/NotoSansSC-Regular.ttf')
-plt.rcParams['font.sans-serif'] = ['DejaVu Sans', 'Noto Sans SC']
-plt.rcParams['axes.unicode_minus'] = False
+FONT_CANDIDATES = [
+    "/usr/share/fonts/truetype/chinese/NotoSansSC-Regular.ttf",
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "C:/Windows/Fonts/msyh.ttc",
+    "C:/Windows/Fonts/arial.ttf",
+]
+for _font in FONT_CANDIDATES:
+    if os.path.exists(_font):
+        try:
+            fm.fontManager.addfont(_font)
+        except Exception:
+            pass
+        break
 
-import os
+plt.rcParams["font.sans-serif"] = ["DejaVu Sans", "Noto Sans SC", "Arial", "Segoe UI"]
+plt.rcParams["axes.unicode_minus"] = False
+
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
 os.makedirs(OUT, exist_ok=True)
 

@@ -1,9 +1,11 @@
 # Проверка целостности данных курса: уникальность id, полнота задач/квизов, лаборатории
+import io
+import os
 import re
-import subprocess
 import sys
 
-import os
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
+
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)),
                     "..", "site", "src", "lib", "course")
 MODULES = [

@@ -1,4 +1,11 @@
+# -*- coding: utf-8 -*-
 # Проверка CRC-16/CCITT-FALSE (poly 0x1021, init 0xFFFF) для примера в задаче
+import io
+import sys
+
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
+
+
 def crc16_ccitt(data: bytes) -> int:
     crc = 0xFFFF
     for byte in data:
