@@ -180,7 +180,7 @@ export function LabCsp() {
         {/* карта битов */}
         <div className="flex flex-wrap gap-2">
           {[0, 1, 2, 3].map((byteIdx) => {
-            const cells = [];
+            const cells: number[] = [];
             for (let k = 0; k < 8; k++) cells.push(31 - byteIdx * 8 - k);
             return (
               <div key={byteIdx} className="rounded-md border border-[#1C3244] bg-[#050A14] p-2">

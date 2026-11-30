@@ -18,7 +18,7 @@ export function PlatformRadar() {
         <RadarChart data={DATA} outerRadius="72%">
           <PolarGrid stroke="#1C3244" />
           <PolarAngleAxis dataKey="criterion" tick={{ fill: "#8CA3B8", fontSize: 11 }} />
-          <PolarRadiusAxis domain={[0, 2]} ticks={[0, 1, 2]} tick={{ fill: "#5B7085", fontSize: 10 }} tickFormatter={(v: number) => (v === 0 ? "нет" : v === 1 ? "частично" : "да")} />
+          <PolarRadiusAxis domain={[0, 2]} tick={{ fill: "#5B7085", fontSize: 10 }} tickFormatter={(v: number) => (v === 0 ? "нет" : v === 1 ? "частично" : "да")} />
           {PLATFORMS.map((p) => (
             <Radar
               key={p.name}

@@ -14,13 +14,28 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Бортовое ПО кубсатов — обучающий курс",
+  metadataBase: new URL("http://localhost:3000"),
+  title: {
+    default: "Бортовое ПО кубсатов — обучающий курс",
+    template: "%s — Бортовое ПО кубсатов",
+  },
   description:
-    "Интерактивный курс по бортовому программному обеспечению CubeSat: архитектура, FreeRTOS и Zephyr, протокол CSP, NASA cFS, F Prime. Теория с примерами кода и разбор инженерных задач.",
+    "Интерактивный курс по бортовому программному обеспечению CubeSat: архитектура, FreeRTOS и Zephyr, протокол CSP, NASA cFS, F Prime. Теория с примерами кода, интерактивные лаборатории и разбор инженерных задач.",
   keywords: ["CubeSat", "бортовое ПО", "FreeRTOS", "Zephyr", "CSP", "NASA cFS", "F Prime", "курс", "космос"],
   authors: [{ name: "Дуплей Максим Игоревич" }],
-  icons: {
-    icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
+  openGraph: {
+    type: "website",
+    locale: "ru_RU",
+    siteName: "Бортовое ПО кубсатов",
+    title: "Бортовое ПО кубсатов — обучающий курс",
+    description:
+      "10 модулей, 27 уроков: архитектура, RTOS, CSP, NASA cFS, F Prime, телеметрия, тестирование. Интерактивные лаборатории и задачи с пошаговым разбором.",
+  },
+  twitter: {
+    card: "summary",
+    title: "Бортовое ПО кубсатов — обучающий курс",
+    description:
+      "Интерактивный курс по бортовому ПО CubeSat: лаборатории, задачи с разбором, квиз. Автор — Дуплей Максим Игоревич.",
   },
 };
 
