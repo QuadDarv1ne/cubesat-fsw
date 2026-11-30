@@ -433,7 +433,7 @@ export default function Home() {
                 Содержание курса
               </SheetTitle>
               <SheetDescription className="sr-only">
-                Навигация по модулям и урокам курса «Бортовое ПО кубсатов»
+                Навигация по модулям и урокам курса 'Бортовое ПО кубсатов'
               </SheetDescription>
               <button
                 onClick={() => goTo("start")}
@@ -494,7 +494,7 @@ export default function Home() {
       {/* подвал */}
       <footer className="mt-auto border-t border-[#1C3244] bg-[#0B1626]/60">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 py-6 text-xs text-[#8CA3B8] sm:flex-row">
-          <div>© Дуплей Максим Игоревич, 2026 · ЧОУ ВО «Академия управления и производства»</div>
+          <div>© Дуплей Максим Игоревич, 2026 · ЧОУ ВО 'Академия управления и производства'</div>
           <div className="flex items-center gap-4">
             <span className="hidden font-mono text-[#5B7085] sm:inline">данные: nanosats.eu · IAC-24</span>
           </div>

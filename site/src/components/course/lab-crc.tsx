@@ -48,7 +48,7 @@ export function LabCrc() {
         <div className="flex flex-wrap gap-2">
           <Button variant="outline" size="sm" onClick={() => setInput(PRESET_ASCII)}
             className="border-[#1C3244] bg-[#0B1626] text-[#8CA3B8] hover:border-[#2C5D74] hover:text-[#E6EEF5]">
-            «123456789» (ASCII)
+            '123456789' (ASCII)
           </Button>
           <Button variant="outline" size="sm" onClick={() => setInput(PRESET_FRAME)}
             className="border-[#1C3244] bg-[#0B1626] text-[#8CA3B8] hover:border-[#2C5D74] hover:text-[#E6EEF5]">
@@ -105,8 +105,8 @@ export function LabCrc() {
 
         <p className="flex items-start gap-2 text-xs leading-relaxed text-[#5B7085]">
           <FlaskConical className="mt-0.5 h-3.5 w-3.5 shrink-0" />
-          Эталоны: «123456789» → 0x29B1, кадр 1A CF FC 1D 04 11 0A 00 → 0x8F1C.
-          Нажмите «Испортить бит» — контрольная сумма изменится до неузнаваемости: одна битовая ошибка не проходит незамеченной.
+          Эталоны: '123456789' → 0x29B1, кадр 1A CF FC 1D 04 11 0A 00 → 0x8F1C.
+          Нажмите 'Испортить бит' — контрольная сумма изменится до неузнаваемости: одна битовая ошибка не проходит незамеченной.
         </p>
       </div>
     </div>

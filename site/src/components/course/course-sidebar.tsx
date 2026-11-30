@@ -63,7 +63,7 @@ export function CourseSidebar({ modules, current, completed, onSelect }: {
 
       {q && totalHits === 0 ? (
         <p className="px-2 py-4 text-xs leading-relaxed text-[#5B7085]">
-          Ничего не найдено по запросу «{query.trim()}». Попробуйте другое слово — например, «CRC», «телеметрия» или «FreeRTOS».
+          Ничего не найдено по запросу '{query.trim()}'. Попробуйте другое слово — например, 'CRC', 'телеметрия' или 'FreeRTOS'.
         </p>
       ) : null}
 

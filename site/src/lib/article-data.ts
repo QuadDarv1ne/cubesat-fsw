@@ -1,4 +1,4 @@
-// Данные интерактивной статьи «Бортовое ПО кубсатов»
+// Данные интерактивной статьи 'Бортовое ПО кубсатов'
 // Источники: Nanosats Database (Kulu, IAC-24-B4.6A.13), открытая документация проектов
 
 export const YEARLY_LAUNCHES = [
@@ -167,7 +167,7 @@ export const REFERENCES: { id: string; text: string; url?: string; doi?: string 
   { id: "[1]", text: "Heidt H., Puig-Suari J., Moore A. S., Nakasuka S., Twiggs R. J. CubeSat: A New Generation of Picosatellite for Education and Industry Low-Cost Space Experimentation // 14th AIAA/USU Conference on Small Satellites. Logan, 2000. SSC00-V-5." },
   { id: "[2]", text: "Kulu E. CubeSats & Nanosatellites — 2024 Statistics, Forecast and Reliability // 75th IAC. Milan, 2024. IAC-24-B4.6A.13.", url: "https://www.nanosats.eu/assets/CubeSats-Nanosatellites-2024_ErikKulu_IAC2024.pdf" },
   { id: "[3]", text: "Kulu E. Nanosatellite Launch Forecasts — Track Record and Latest Prediction // 36th AIAA/USU Conference on Small Satellites. Logan, 2022.", url: "https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=5166&context=smallsat" },
-  { id: "[4]", text: "Miranda D. J. F., Ferreira M., Kucinskis F., McComas D. A Comparative Survey on Flight Software Frameworks for «New Space» Nanosatellite Missions // Journal of Aerospace Technology and Management. 2019. Vol. 11. e4619.", doi: "10.5028/jatm.v11.1081" },
+  { id: "[4]", text: "Miranda D. J. F., Ferreira M., Kucinskis F., McComas D. A Comparative Survey on Flight Software Frameworks for 'New Space' Nanosatellite Missions // Journal of Aerospace Technology and Management. 2019. Vol. 11. e4619.", doi: "10.5028/jatm.v11.1081" },
   { id: "[5]", text: "Bocchino R. L., Canham T. K., Watney G. J., Reder L. J., Levison J. W. F Prime: An Open-Source Framework for Small-Scale Flight Software Systems // 32nd AIAA/USU Conference on Small Satellites. Logan, 2018.", url: "https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/CL18-2993.pdf" },
   { id: "[6]", text: "Canham T. K. The Mars Ingenuity Helicopter — A Victory for Open-Source Software. JPL, NASA, 2022. NTRS 20230005509.", url: "https://ntrs.nasa.gov/citations/20230005509" },
   { id: "[7]", text: "McComas D., Padilla J., Volpe M. et al. The Core Flight System (cFS) Community: Providing Low Cost Solutions for Small Spacecraft. NASA, 2016. NTRS 20160010300.", url: "https://ntrs.nasa.gov/citations/20160010300" },

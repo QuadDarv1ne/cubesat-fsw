@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { CheckCircle2, XCircle, Satellite } from "lucide-react";
 import { crc16ccitt, parseHex, LabHeader } from "./lab-utils";
 
-// Бикон «ПРИЗМА-1» (22 байта): формат из модуля 8
+// Бикон 'ПРИЗМА-1' (22 байта): формат из модуля 8
 const GOOD = "50 52 5A 31 81 5F 07 00 1B 10 AF 00 56 01 01 00 03 00 00 00 76 7F";
 const BAD = "50 52 5A 31 81 5F 07 00 13 10 AF 00 56 01 01 00 03 00 00 00 76 7F";
 
@@ -90,7 +90,7 @@ function decode(bytes: Uint8Array): Decoded | null {
   };
 }
 
-/** Лаборатория: декодер бикона «ПРИЗМА-1» (модули 7–8) */
+/** Лаборатория: декодер бикона 'ПРИЗМА-1' (модули 7–8) */
 export function LabBeacon() {
   const [input, setInput] = useState(GOOD);
   const parsed = useMemo(() => parseHex(input), [input]);
@@ -100,7 +100,7 @@ export function LabBeacon() {
     <div className="overflow-hidden rounded-lg border border-[#1C3244] bg-[#0B1626]">
       <LabHeader
         title="Лаборатория: декодер бикона"
-        note="Бикон учебного кубсата «ПРИЗМА-1»: 22 байта, поля little-endian, CRC-16/CCITT-FALSE (big-endian) в конце. Правьте hex — декодер пересчитывает всё на лету."
+        note="Бикон учебного кубсата 'ПРИЗМА-1': 22 байта, поля little-endian, CRC-16/CCITT-FALSE (big-endian) в конце. Правьте hex — декодер пересчитывает всё на лету."
       />
 
       <div className="space-y-4 p-4 sm:p-5">

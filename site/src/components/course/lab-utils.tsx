@@ -20,10 +20,10 @@ export function parseHex(input: string): { bytes: Uint8Array; error: string | nu
   const out: number[] = [];
   for (const part of cleaned.split(" ")) {
     if (!/^[0-9a-fA-F]+$/.test(part)) {
-      return { bytes: new Uint8Array(0), error: `«${part}» — не шестнадцатеричная запись` };
+      return { bytes: new Uint8Array(0), error: `'${part}' — не шестнадцатеричная запись` };
     }
     if (part.length % 2 !== 0) {
-      return { bytes: new Uint8Array(0), error: `«${part}» — нечётное число цифр, байты записывают парами` };
+      return { bytes: new Uint8Array(0), error: `'${part}' — нечётное число цифр, байты записывают парами` };
     }
     for (let i = 0; i < part.length; i += 2) {
       out.push(parseInt(part.slice(i, i + 2), 16));
