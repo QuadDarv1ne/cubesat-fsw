@@ -156,10 +156,10 @@ bun run start
 
 **Зависимости:**
 
-- `gen_docx.js` / `cubesat_article.js` — Node.js и пакеты `docx`, `image-size`
+- `gen_docx.js` / `cubesat_article.js` - Node.js и пакеты `docx`, `image-size`
   (`npm install` внутри `generators/`, см. `package.json`);
-- python-скрипты графиков — `matplotlib`;
-- `gen_arch.py` — дополнительно `playwright` с установленным Chromium
+- python-скрипты графиков - `matplotlib`;
+- `gen_arch.py` - дополнительно `playwright` с установленным Chromium
   (`pip install playwright && playwright install chromium`).
 
 **Быстрые проверки целостности** (без зависимостей, кроме стандартной
@@ -174,8 +174,10 @@ python generators/check_examples.py   # эталонные CRC и трасса F
 
 Статистика запусков — Nanosats Database ([nanosats.eu](https://www.nanosats.eu),
 E. Kulu, IAC-24-B4.6A.13); обзор платформ полётного ПО — Miranda et al.
-(JATM, 2019); материалы NASA cFS, JPL F Prime. Полные библиографические
-записи — в разделе "Список литературы" статьи и в разделе "Литература"
+(JATM, 2019); материалы NASA cFS, JPL F Prime.
+
+Полные библиографические
+записи - в разделе "Список литературы" статьи и в разделе "Литература"
 на сайте (урок 10-2).
 
 ---
